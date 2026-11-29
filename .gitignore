@@ -19,5 +19,4 @@ chroma_db/
 # Temporary extracted assignment files
 _source/
 .gitignore
-config.bat
 node_modules
